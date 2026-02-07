@@ -1,0 +1,72 @@
+# ============================
+# Python allgemein
+# ============================
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+
+# Virtual Environments
+venv/
+.env/
+.venv/
+env/
+
+# Pip / Installationsreste
+pip-log.txt
+
+# ============================
+# Flask spezifisch
+# ============================
+
+instance/
+*.log
+
+# ============================
+# OS / System Dateien
+# ============================
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ============================
+# IDE / Editor (VS Code etc.)
+# ============================
+
+.vscode/
+.idea/
+*.swp
+
+# ============================
+# Node / Frontend Build (falls später Angular/Vite etc.)
+# ============================
+
+node_modules/
+dist/
+build/
+
+# ============================
+# Codio / Guides (nicht ins Repo)
+# ============================
+
+.codio/
+.guides/
+
+# ============================
+# Images / Exports die nicht wichtig sind
+# ============================
+
+export_project.png
+meme.png
+swagger.png
+
+# ============================
+# Optional: Secrets
+# ============================
+
+*.env
+config.json
+secrets.json
